@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Basani Yashaswini, Computer Science and Engineering student and aspiring software engineer." />
+  <title>Basani Yashaswini | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1020;--panel:#111a2e;--panel2:#151f36;--text:#edf2ff;--muted:#a7b2ca;--accent:#8b9cff;--accent2:#5eead4;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 80% 0%,#202c55 0,transparent 32%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.84);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.15rem "Space Grotesk";letter-spacing:-.04em}.brand span{color:var(--accent2)}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--accent2)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:7px 11px;border-radius:9px}
+    .hero{min-height:610px;display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:50px;padding:85px 0 70px}
+    .eyebrow{color:var(--accent2);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+    h1,h2,h3{font-family:"Space Grotesk";line-height:1.15;letter-spacing:-.04em}
+    h1{font-size:clamp(2.7rem,6vw,5rem);margin:16px 0}.gradient{background:linear-gradient(100deg,#fff 15%,#aab7ff 55%,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:650px;color:var(--muted);font-size:1.08rem}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:11px;font-weight:700;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:linear-gradient(110deg,#8b9cff,#6e7ff0);color:#0b1020;border:0}.btn:hover{transform:translateY(-3px)}
+    .hero-card{background:linear-gradient(145deg,rgba(139,156,255,.17),rgba(94,234,212,.07));border:1px solid var(--line);border-radius:25px;padding:28px;box-shadow:0 25px 80px rgba(0,0,0,.25)}
+    .avatar{height:260px;border-radius:18px;background:linear-gradient(135deg,#273967,#18283a);display:grid;place-items:center;overflow:hidden;color:#dbe5ff}.avatar img{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block}
+    .hero-card h3{font-size:1.35rem;margin:22px 0 5px}.hero-card p{font-size:.93rem;margin:0}
+    .mini-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{font-size:.78rem;padding:6px 10px;border-radius:100px;background:rgba(255,255,255,.07);border:1px solid var(--line);color:#d7e0f5}
+    section{padding:76px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:30px}.section-head h2{font-size:clamp(2rem,4vw,2.8rem);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}.panel,.project,.timeline-card{background:rgba(17,26,46,.82);border:1px solid var(--line);border-radius:18px;padding:25px}
+    .panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:16px;background:rgba(255,255,255,.04);border-radius:12px}.fact strong{display:block;color:var(--accent2);font-size:.82rem}.fact span{font-size:.92rem}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{display:flex;flex-direction:column;min-height:280px}.project-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.project h3{font-size:1.35rem;margin:15px 0 8px}.project p{color:var(--muted);font-size:.95rem;margin:0 0 16px}.project .mini-tags{margin-top:auto;padding:0 0 17px}.project a{color:var(--accent2);font-weight:700;font-size:.9rem}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skillbox{padding:22px;background:rgba(17,26,46,.82);border:1px solid var(--line);border-radius:16px}.skillbox h3{font-size:1.08rem;margin:0 0 14px}.skillbox p{color:var(--muted);margin:0;font-size:.93rem}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}.timeline-card h3{margin:0 0 5px;font-size:1.15rem}.timeline-card .meta{color:var(--accent2);font-size:.85rem;font-weight:700}.timeline-card p{color:var(--muted);margin:9px 0 0}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-card{padding:24px;border:1px solid var(--line);border-radius:16px;background:rgba(17,26,46,.82)}.contact-card p{color:var(--muted);margin:6px 0}.contact-card a{color:var(--accent2);overflow-wrap:anywhere}
+    footer{padding:28px 0;color:var(--muted);font-size:.86rem;text-align:center}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:60px;gap:28px}.hero-card{max-width:440px}.about-grid,.project-grid,.skills,.two-col,.contact{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#10182b;padding:20px 5%;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.facts{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">YASHASWINI<span>.</span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation">Menu</button>
+  <div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Computer Science & Engineering Student</div>
+      <h1>Hi, I'm <span class="gradient">Basani Yashaswini.</span></h1>
+      <p>I'm an aspiring software engineer who enjoys turning ideas into useful applications. I work with Python and web technologies, keep strengthening my computer science fundamentals, and love learning by building projects.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="#contact">Get in touch</a><a class="btn" href="https://github.com/Yashaswini-05218" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    </div>
+    <aside class="hero-card">
+      <div class="avatar"><img src="yashaswini-photo.webp" alt="Portrait of Basani Yashaswini"></div>
+      <h3>Software Engineering Intern Aspirant</h3>
+      <p>Based in Warangal, Telangana, India</p>
+      <div class="mini-tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">HTML & CSS</span><span class="tag">Networking</span></div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">A little about me</div><h2>Curious mind. Practical builder.</h2></div>
+    <div class="about-grid">
+      <div class="panel"><p>I'm pursuing a B.Tech in Computer Science & Engineering at Kakatiya Institute of Technology and Science. I have hands-on project experience with Python, JavaScript, HTML, and CSS. I enjoy solving problems, exploring how software works, and building applications from the user interface through to the application logic. I'm currently looking for opportunities to learn from real-world engineering work and grow as a software developer.</p></div>
+      <div class="facts">
+        <div class="fact"><strong>DEGREE</strong><span>B.Tech, CSE</span></div>
+        <div class="fact"><strong>GRADUATION</strong><span>2028</span></div>
+        <div class="fact"><strong>LOCATION</strong><span>Warangal, India</span></div>
+        <div class="fact"><strong>FOCUS</strong><span>Software Engineering</span></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects I've built</h2><p>A couple of projects where I applied my programming and problem-solving skills.</p></div>
+    <div class="project-grid">
+      <article class="project">
+        <div class="project-top"><span class="eyebrow">01 / Python</span><span class="tag">Career technology</span></div>
+        <h3>SmartHire AI — AI-Based Career Assistant</h3>
+        <p>Built a Python-based career assistant that compares a user's skills and goals with job listings and recommends relevant opportunities. Implemented rule-based skill matching, structured inputs and outputs in JSON, and tested the logic against a sample dataset of 100+ listings. Designed the matching system so additional job-board data sources can be added later.</p>
+        <div class="mini-tags"><span class="tag">Python</span><span class="tag">JSON</span><span class="tag">Rule-based matching</span></div>
+        <a href="https://github.com/Yashaswini-05218/Smarthine-ai" target="_blank" rel="noreferrer">View project on GitHub ↗</a>
+      </article>
+      <article class="project">
+        <div class="project-top"><span class="eyebrow">02 / Frontend</span><span class="tag">Web development</span></div>
+        <h3>Responsive E-Commerce Shopping Website</h3>
+        <p>Designed and developed a responsive shopping website front-end with product listing and detail pages. Added DOM-based interactions for cart actions, navigation, and dynamic content rendering without a framework. Organized the HTML, CSS, and JavaScript into reusable parts to make the project easier to extend.</p>
+        <div class="mini-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">DOM</span></div>
+        <a href="https://github.com/Yashaswini-05218/Shopping_" target="_blank" rel="noreferrer">View project on GitHub ↗</a>
+      </article>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">What I work with</div><h2>Technical skills</h2></div>
+    <div class="skills">
+      <div class="skillbox"><h3>Programming languages</h3><p>Java · Python · C</p></div>
+      <div class="skillbox"><h3>Web technologies</h3><p>HTML · CSS · JavaScript</p></div>
+      <div class="skillbox"><h3>Core computer science</h3><p>Data Structures & Algorithms · Object-Oriented Programming</p></div>
+      <div class="skillbox"><h3>Networking</h3><p>Networking fundamentals · Cisco learning tools</p></div>
+      <div class="skillbox"><h3>Problem solving</h3><p>Practising DSA problems on LeetCode and GeeksforGeeks</p></div>
+      <div class="skillbox"><h3>Database fundamentals</h3><p>Coursework in Database Management Systems</p></div>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">My learning journey</div><h2>Education & certifications</h2></div>
+    <div class="two-col">
+      <div class="timeline-card"><h3>Kakatiya Institute of Technology and Science</h3><div class="meta">2024 – 2028</div><p>Bachelor of Technology — Computer Science & Engineering</p></div>
+      <div class="timeline-card"><h3>Sri Chaitanya Junior College</h3><div class="meta">2022 – 2024</div><p>Intermediate — State Board</p></div>
+      <div class="timeline-card"><h3>Web Development — Shiksha</h3><p>Certification</p></div>
+      <div class="timeline-card"><h3>Introduction to Cybersecurity</h3><p>Cisco Networking Academy</p></div>
+      <div class="timeline-card"><h3>Getting Started with Cisco Packet Tracer</h3><p>Cisco Networking Academy</p></div>
+      <div class="timeline-card"><h3>Hackathon participant</h3><p>Participated in a hackathon organized at Kakatiya Institute of Technology and Science.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Let's connect</div><h2>Have an opportunity or idea?</h2><p>Feel free to reach out. I'd be happy to connect.</p></div>
+    <div class="contact">
+      <div class="contact-card"><strong>Email</strong><p><a href="mailto:yashaswinibasani@gmail.com">yashaswinibasani@gmail.com</a></p></div>
+      <div class="contact-card"><strong>LinkedIn</strong><p><a href="https://linkedin.com/in/yashaswinibasani" target="_blank" rel="noreferrer">linkedin.com/in/yashaswinibasani ↗</a></p></div>
+      <div class="contact-card"><strong>GitHub</strong><p><a href="https://github.com/Yashaswini-05218" target="_blank" rel="noreferrer">github.com/Yashaswini-05218 ↗</a></p></div>
+      <div class="contact-card"><strong>Phone</strong><p><a href="tel:+918309197891">+91 83091 97891</a></p></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Basani Yashaswini · Designed and built with HTML, CSS & JavaScript.</div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('navlinks').classList.toggle('open'));
+  document.querySelectorAll('.navlinks a').forEach(link => link.addEventListener('click', () => document.getElementById('navlinks').classList.remove('open')));
+</script>
+</body>
+</html>
